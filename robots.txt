@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brinkeublast.github.io/dirt-town-mod-menu/sitemap.xml
